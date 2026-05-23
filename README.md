@@ -1,1 +1,2 @@
 # sistema-de-monitoreo-ambiental
+Este proyecto implementa un sistema de monitoreo que mide temperatura y humedad (con un DHT11) y detecta movimientos (con un MPU6050) usando un ESP32 programado en MicroPython. Los datos se envían periódicamente a un servidor web y se generan alertas por Telegram cuando se superan ciertos umbrales de temperatura, humedad o movimientos bruscos. También incluye un botón de pánico que activa un buzzer y envía una alerta inmediata.
